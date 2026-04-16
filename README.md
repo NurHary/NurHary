@@ -1,4 +1,4 @@
 ## Nur Hary
 **Game Developers!**
-- Praise The Code!
+## Praise The Code!
 <!-- <div align="center"></div> -->
